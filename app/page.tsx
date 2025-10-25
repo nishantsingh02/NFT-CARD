@@ -41,9 +41,6 @@ export default function Home() {
           onNFTClick={handleNFTClick}
         />
       </div>
-      <div>
-        Footer
-      </div>
     </div>
   );
 }
